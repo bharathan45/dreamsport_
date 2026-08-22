@@ -1,0 +1,6 @@
+{
+  "name": "DREAM SPORTS - Estimate Bill Processing System",
+  "description": "Admin-only Estimate Bill Processing System for DREAM SPORTS sports shop with estimate creation, bill generation, printable receipts, analytics, and Excel exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

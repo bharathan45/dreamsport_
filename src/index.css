@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @media print {
+    /* Hide non-printable app UI elements during printing */
+    .no-print {
+      display: none !important;
+    }
+
+    body {
+      background-color: white !important;
+      color: black !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    /* Target the printable receipt/estimate container */
+    .printable-document {
+      box-shadow: none !important;
+      border: 1px solid #1e293b !important;
+      margin: 0 auto !important;
+      padding: 1.5rem !important;
+      max-width: 100% !important;
+      width: 100% !important;
+      page-break-inside: avoid;
+    }
+
+    /* Table adjustments for clean print */
+    table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+    }
+
+    th, td {
+      border: 1px solid #1e293b !important;
+      color: black !important;
+    }
+  }
+}
+
